@@ -1,0 +1,420 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User" at "2026-04-29T13:11:33.0329069Z"
+Built from '6000.3/staging' branch; Version is '6000.3.12f1 (fca03ac9b0d5) revision 16556090'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32607 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-04-29T13:11:33Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.12f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+C:/Users/User/Ninja 2D
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+49561
+-licensingIpc
+LicenseClient-User
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/User/Ninja 2D
+C:/Users/User/Ninja 2D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [9204]  Target information:
+
+Player connection [9204]  * "[IP] 192.168.0.162 [Port] 0 [Flags] 2 [Guid] 3580647516 [EditorId] 3580647516 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-758057M) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [9204] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [9204] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 132.10 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.12f1 (fca03ac9b0d5)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/User/Ninja 2D/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 Ti (ID=0x2803)
+    Vendor:   NVIDIA
+    VRAM:     7949 MB
+    Driver:   32.0.15.9186
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56976
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-User"
+[Licensing::IpcConnector] LicenseClient-User channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User-6000.3.12" at "2026-04-29T13:11:35.1368236Z"
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              8647489e16b54090a94879871032c0fa
+  Correlation Id:          3bda6bc1727f16e8befdee496eae24f5
+  External correlation Id: 5496879827659939778
+  Machine Id:              O6PamjlEgyKU5ophK/rE0W+XdYU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-User-6000.3.12" (connect: 0.00s, validation: 0.00s, handshake: 1.92s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User-6000.3.12-notifications" at "2026-04-29T13:11:37.0535863Z"
+[Licensing::Module] Licensing Background thread has ended after 4.02s
+[Licensing::Module] Licensing is initialized (took 2.36s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 20066361529264-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 2.359420 seconds.
+- Loaded All Assemblies, in  3.978 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.369 seconds
+Domain Reload Profiling: 4346ms
+	BeginReloadAssembly (142ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (229ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (2403ms)
+	LoadAllAssembliesAndSetupDomain (1191ms)
+		LoadAssemblies (140ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1188ms)
+			TypeCache.Refresh (1186ms)
+				TypeCache.ScanAssembly (958ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (370ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (328ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (80ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (70ms)
+			ProcessInitializeOnLoadAttributes (122ms)
+			ProcessInitializeOnLoadMethodAttributes (53ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.714 seconds
+Refreshing native plugins compatible for Editor in 1.05 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.829 seconds
+Domain Reload Profiling: 1540ms
+	BeginReloadAssembly (167ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (465ms)
+		LoadAssemblies (318ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (236ms)
+			TypeCache.Refresh (165ms)
+				TypeCache.ScanAssembly (152ms)
+			BuildScriptInfoCaches (58ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (830ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (689ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (123ms)
+			ProcessInitializeOnLoadAttributes (437ms)
+			ProcessInitializeOnLoadMethodAttributes (110ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 0.95 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.5 MB). Loaded Objects now: 7767.
+Memory consumption went from 156.8 MB to 152.3 MB.
+Total: 7.383800 ms (FindLiveObjects: 0.530500 ms CreateObjectMapping: 0.483800 ms MarkObjects: 4.454200 ms  DeleteObjects: 1.914700 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 386195.789402 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites
+  artifactKey: Guid(6a28bb59cd6ce9e4a93ebecd29ee60c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites using Guid(6a28bb59cd6ce9e4a93ebecd29ee60c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ce801223336040578d52d369eb4f6f74') in 0.0046611 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.928881 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites
+  artifactKey: Guid(6a28bb59cd6ce9e4a93ebecd29ee60c9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites using Guid(6a28bb59cd6ce9e4a93ebecd29ee60c9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c0c7a81c4d48f3f7f60b68a758eb305f') in 0.0399309 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.573258 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Idle
+  artifactKey: Guid(b68bc3e7ceb8dc04da58e0e534524b9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Idle using Guid(b68bc3e7ceb8dc04da58e0e534524b9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4861154bb37674bbc0138d46df2cafd9') in 0.0005262 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.923573 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Idle
+  artifactKey: Guid(b68bc3e7ceb8dc04da58e0e534524b9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Idle using Guid(b68bc3e7ceb8dc04da58e0e534524b9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0b89f591e80af21df4ec98290a2d19f8') in 0.0095294 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.777219 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/New Material.mat
+  artifactKey: Guid(5c2a7df1f21aaaa4b84d46ee38abb4ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/New Material.mat using Guid(5c2a7df1f21aaaa4b84d46ee38abb4ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3261ed83d4b9a433b900a3bc9aac79da') in 0.0446415 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.850536 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt
+  artifactKey: Guid(041a25220b0a8f04e9983bacb7a94d0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt using Guid(041a25220b0a8f04e9983bacb7a94d0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d02b5ef75a83d43aef9e11703331382') in 0.0006226 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.676996 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Run
+  artifactKey: Guid(79137771157480d49a7e0b5056f104fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Run using Guid(79137771157480d49a7e0b5056f104fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '207e6b1043e6a0e00fcc0da4315fd7e4') in 0.000468 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.431719 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt
+  artifactKey: Guid(041a25220b0a8f04e9983bacb7a94d0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt using Guid(041a25220b0a8f04e9983bacb7a94d0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6cfed28ba733f392e4a3ec6a5acb84b2') in 0.0101696 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.463282 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Run
+  artifactKey: Guid(79137771157480d49a7e0b5056f104fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Run using Guid(79137771157480d49a7e0b5056f104fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c95c3697fa85a0d46e245ab0d76ee9a6') in 0.0104507 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.272294 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack
+  artifactKey: Guid(dd6e2f2af07cc0545a77c81b28110ac1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack using Guid(dd6e2f2af07cc0545a77c81b28110ac1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ce516edc99e471c066ca0fae91368353') in 0.0004947 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.924192 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack
+  artifactKey: Guid(dd6e2f2af07cc0545a77c81b28110ac1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack using Guid(dd6e2f2af07cc0545a77c81b28110ac1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cfaf284af45272ae9f8c863a3ddec771') in 0.0119167 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.565726 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Die
+  artifactKey: Guid(9948bb46d59601644999a471b476f84e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Die using Guid(9948bb46d59601644999a471b476f84e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '214f271e378c72da2f4b2f2cfa7c806a') in 0.0006323 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.914995 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Die
+  artifactKey: Guid(9948bb46d59601644999a471b476f84e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Die using Guid(9948bb46d59601644999a471b476f84e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8b96cf3053169a9a2fa7337169ddbb7d') in 0.0098328 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.792267 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__002.png
+  artifactKey: Guid(248751124e6c29b4eb88f1ffb2058b8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__002.png using Guid(248751124e6c29b4eb88f1ffb2058b8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)[Licensing::Client] Successfully resolved entitlement details
+ -> (artifact id: '2cc8d35a3d910a47d638edd53aa55dd6') in 0.0747302 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__007.png
+  artifactKey: Guid(d5b972eec20b8bb488470dc2e8dd1d8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__007.png using Guid(d5b972eec20b8bb488470dc2e8dd1d8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1dc5211efa54d9d7b6bf1f6de17ade60') in 0.0146178 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__005.png
+  artifactKey: Guid(55900ed4e7374264e8696ffe0f68ffd0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__005.png using Guid(55900ed4e7374264e8696ffe0f68ffd0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e03383370aa5f482a6321269daf4407f') in 0.017705 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__008.png
+  artifactKey: Guid(0c18b0c96a837994aaf717dd65f80be8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__008.png using Guid(0c18b0c96a837994aaf717dd65f80be8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '618f5ee0347721fa7dbf36a72515faf7') in 0.0163757 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__003.png
+  artifactKey: Guid(6bc48e145d478fb4a9260b93237e1cc1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__003.png using Guid(6bc48e145d478fb4a9260b93237e1cc1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cce590c4109758851fe01c80c83249c9') in 0.0189487 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__006.png
+  artifactKey: Guid(8de79e8bd69b8574a98f615ae4d91d9f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__006.png using Guid(8de79e8bd69b8574a98f615ae4d91d9f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '006d73e4073ce64df2945be3ce1e8450') in 0.0167959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.789747 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__001.png
+  artifactKey: Guid(350a32559bc055a46966533bf31404ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__001.png using Guid(350a32559bc055a46966533bf31404ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5b944da2660bef4058f150b186d22310') in 0.0212821 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__004.png
+  artifactKey: Guid(c877c365c149fc54088f6770c4c8b4eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__004.png using Guid(c877c365c149fc54088f6770c4c8b4eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dfc468fa598438a9be184e25bf251d67') in 0.0196787 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__005.png
+  artifactKey: Guid(7922ef8f7b73d454eb43674392e6f941) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__005.png using Guid(7922ef8f7b73d454eb43674392e6f941) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '94d1959fe4dd141cc9eb451e6ccc4f66') in 0.0146626 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__003.png
+  artifactKey: Guid(a7fe57846a15cdd439c544e16246f3ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__003.png using Guid(a7fe57846a15cdd439c544e16246f3ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e8b7ebce34f89569d3f1db0de3fb280f') in 0.0143944 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

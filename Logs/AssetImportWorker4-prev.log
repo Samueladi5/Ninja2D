@@ -1,0 +1,2339 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.12f1 (fca03ac9b0d5) revision 16556090'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User" at "2026-04-29T13:12:43.5278514Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32607 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-04-29T13:12:43Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.12f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker4
+-projectPath
+C:/Users/User/Ninja 2D
+-logFile
+Logs/AssetImportWorker4.log
+-srvPort
+49561
+-licensingIpc
+LicenseClient-User
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/User/Ninja 2D
+C:/Users/User/Ninja 2D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [31536]  Target information:
+
+Player connection [31536]  * "[IP] 192.168.0.162 [Port] 0 [Flags] 2 [Guid] 1806256062 [EditorId] 1806256062 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-758057M) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31536] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [31536] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.06 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.12f1 (fca03ac9b0d5)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/User/Ninja 2D/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 Ti (ID=0x2803)
+    Vendor:   NVIDIA
+    VRAM:     7949 MB
+    Driver:   32.0.15.9186
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56208
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-User"
+[Licensing::IpcConnector] LicenseClient-User channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User-6000.3.12" at "2026-04-29T13:12:45.2948018Z"
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              c1b66002e0cd418087f0d8f228e8aa62
+  Correlation Id:          3bda6bc1727f16e8befdee496eae24f5
+  External correlation Id: 1471704033098568125
+  Machine Id:              O6PamjlEgyKU5ophK/rE0W+XdYU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-User-6000.3.12" (connect: 0.00s, validation: 0.00s, handshake: 1.68s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User-6000.3.12-notifications" at "2026-04-29T13:12:46.9780375Z"
+[Licensing::Module] Licensing Background thread has ended after 3.45s
+[Licensing::Module] Licensing is initialized (took 2.69s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 20066361529264-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 2.691525 seconds.
+- Loaded All Assemblies, in  3.028 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.349 seconds
+Domain Reload Profiling: 3376ms
+	BeginReloadAssembly (110ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (2731ms)
+	LoadAllAssembliesAndSetupDomain (143ms)
+		LoadAssemblies (108ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (140ms)
+			TypeCache.Refresh (139ms)
+				TypeCache.ScanAssembly (128ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (350ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (308ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (72ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (70ms)
+			ProcessInitializeOnLoadAttributes (117ms)
+			ProcessInitializeOnLoadMethodAttributes (45ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.662 seconds
+Refreshing native plugins compatible for Editor in 1.36 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.824 seconds
+Domain Reload Profiling: 1484ms
+	BeginReloadAssembly (149ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (435ms)
+		LoadAssemblies (289ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (225ms)
+			TypeCache.Refresh (161ms)
+				TypeCache.ScanAssembly (150ms)
+			BuildScriptInfoCaches (52ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (825ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (696ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (126ms)
+			ProcessInitializeOnLoadAttributes (442ms)
+			ProcessInitializeOnLoadMethodAttributes (108ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.39 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (5.2 MB). Loaded Objects now: 7767.
+Memory consumption went from 155.0 MB to 149.8 MB.
+Total: 10.355600 ms (FindLiveObjects: 0.687400 ms CreateObjectMapping: 0.464300 ms MarkObjects: 6.358500 ms  DeleteObjects: 2.844100 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 386272.664832 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__008.png
+  artifactKey: Guid(ce331edcfdaafcc40998c97685b3d002) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__008.png using Guid(ce331edcfdaafcc40998c97685b3d002) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '00a883872b31b5d17331e061331c99fb') in 0.1443938 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 31.521534 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Dead__000.png
+  artifactKey: Guid(68d1b49c6e732514fb076e44bbc64681) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Dead__000.png using Guid(68d1b49c6e732514fb076e44bbc64681) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7e88154f5d167da6ebae538c0f1d95e7') in 0.0147089 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.715441 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Dead__000.png
+  artifactKey: Guid(68d1b49c6e732514fb076e44bbc64681) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Dead__000.png using Guid(68d1b49c6e732514fb076e44bbc64681) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b77724917fb85f6e7a9fcd0384e54f81') in 0.064618 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.005977 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__009.png
+  artifactKey: Guid(b8d3eb4e4e25d5b42a9c0cbe60ea1aa2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__009.png using Guid(b8d3eb4e4e25d5b42a9c0cbe60ea1aa2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f43a5f97a37f9aeb35bf8bdf5936f611') in 0.0196883 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__005.png
+  artifactKey: Guid(1db5f908a6e57e14d9e7c8da3ec1a8b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__005.png using Guid(1db5f908a6e57e14d9e7c8da3ec1a8b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '237c7a674d796aa3d0786f70729394ca') in 0.014633 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__003.png
+  artifactKey: Guid(5a5a30734be19d44b99e83ebf0e9c343) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__003.png using Guid(5a5a30734be19d44b99e83ebf0e9c343) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9f439fedaa81a1ec53e3976bd729a82b') in 0.015095 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__000.png
+  artifactKey: Guid(1555ab1243c4fdc45abfbc9de3f848e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__000.png using Guid(1555ab1243c4fdc45abfbc9de3f848e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '65c4bae91f58171d79ed81a5e77bd474') in 0.0151093 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__006.png
+  artifactKey: Guid(2ed672c49855c604c8b2a0c7ecd1340b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__006.png using Guid(2ed672c49855c604c8b2a0c7ecd1340b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '33ffe58e3d996e65398a4d88c88d0658') in 0.0152657 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.901692 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__009.png
+  artifactKey: Guid(a30a32240e336bb4f830c13c3e2757b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__009.png using Guid(a30a32240e336bb4f830c13c3e2757b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3fd9c57fdae33601533add5249f49105') in 0.0184781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__004.png
+  artifactKey: Guid(22aeff8877b329245aebcf3e61cbcf83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__004.png using Guid(22aeff8877b329245aebcf3e61cbcf83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1de2ddd13bc4e836f533b5167698c486') in 0.0172882 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__006.png
+  artifactKey: Guid(519773d1d306ee14189a53e27cf2afba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__006.png using Guid(519773d1d306ee14189a53e27cf2afba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '972ea6f9803839fb654e6566bc254437') in 0.015277 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__000.png
+  artifactKey: Guid(096e29cad35bbf74fb6e36a3e49fba72) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__000.png using Guid(096e29cad35bbf74fb6e36a3e49fba72) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b58f71499590afdbd804c5b10e1e6932') in 0.0155602 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.701788 seconds.
+  path: Assets/GameResources/Sprites/Idle__000.png
+  artifactKey: Guid(cc44983c943831d4c847df44f3086bd4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Sprites/Idle__000.png using Guid(cc44983c943831d4c847df44f3086bd4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3e471df26212847a92436abd2421cd72') in 0.0128695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.109846 seconds.
+  path: Assets/GameResources/Sprites/Idle__000.png
+  artifactKey: Guid(cc44983c943831d4c847df44f3086bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Sprites/Idle__000.png using Guid(cc44983c943831d4c847df44f3086bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1073daf0ff6d0652dc1e264f4e006890') in 0.078252 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.002731 seconds.
+  path: Assets/GameResources/Sprites/Enemy.png
+  artifactKey: Guid(cc44983c943831d4c847df44f3086bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Sprites/Enemy.png using Guid(cc44983c943831d4c847df44f3086bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '72ddbe767875b1c80efc467b6ed25a77') in 0.0173431 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.891462 seconds.
+  path: Assets/GameResources/Sprites/Enemy.png
+  artifactKey: Guid(cc44983c943831d4c847df44f3086bd4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Sprites/Enemy.png using Guid(cc44983c943831d4c847df44f3086bd4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '10ee4a679a8d210973f03eaa62a1fc69') in 0.0120435 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.644142 seconds.
+  path: Assets/GameResources/Sprites/Enemy.png
+  artifactKey: Guid(cc44983c943831d4c847df44f3086bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Sprites/Enemy.png using Guid(cc44983c943831d4c847df44f3086bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '13beb0db5acd78c75d440f254fb58ecc') in 0.0213584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.933767 seconds.
+  path: Assets/GameResources/Sprites/Enemy.png
+  artifactKey: Guid(cc44983c943831d4c847df44f3086bd4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Sprites/Enemy.png using Guid(cc44983c943831d4c847df44f3086bd4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '180b2b3086207275d271fbdc19af3091') in 0.0131078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.190631 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'be027fdf2bdaae2f019df07bb1f59055') in 0.0128995 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.411467 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '243782a436b33d2b1369fe476557fe93') in 0.0101673 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.771321 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0172a0e2b9b587aa7eac7584b5185aa3') in 0.0176157 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.045777 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fa6ea0186201b9da6a8d99124040ef85') in 0.0102702 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.509003 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '141643911384644880534f7188e86df9') in 0.0108062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.587537 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '056c3976ddf7747380bee27a2463cbf2') in 0.0096003 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 14.406496 seconds.
+  path: Assets/Scripts/Enemy
+  artifactKey: Guid(d17a834fd1197144c9b542fb8da033cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Enemy using Guid(d17a834fd1197144c9b542fb8da033cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5bcb2e6ee14d256d89ac6490e5765473') in 0.0005647 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.936595 seconds.
+  path: Assets/Scripts/Enemy
+  artifactKey: Guid(d17a834fd1197144c9b542fb8da033cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy using Guid(d17a834fd1197144c9b542fb8da033cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '41891b57e4d216aa1730953672ad1fe6') in 0.0098704 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 14.656949 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__000.png
+  artifactKey: Guid(bc3fa342ebf96fb479608405ed6294f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__000.png using Guid(bc3fa342ebf96fb479608405ed6294f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5ac428502f87312baea0ffd93d049f7f') in 0.0312968 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.809377 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__002.png
+  artifactKey: Guid(248751124e6c29b4eb88f1ffb2058b8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Attack/Attack__002.png using Guid(248751124e6c29b4eb88f1ffb2058b8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '003657758f63309dd0edc4eaf4399874') in 0.0187819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.553629 seconds.
+  path: Assets/GameResources/Animation/Enemy/Attack.anim
+  artifactKey: Guid(24848568e93b5b548a82598d623a8474) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Attack.anim using Guid(24848568e93b5b548a82598d623a8474) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '266a2f8b49b1f5d783bbca6e8fe58691') in 0.0176564 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.865012 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__000.png
+  artifactKey: Guid(256039723164f9b4cb878da4e98d53d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__000.png using Guid(256039723164f9b4cb878da4e98d53d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'faeae1cafe28af21d80d7e38c309a5fe') in 0.0243932 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.623410 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__008.png
+  artifactKey: Guid(ce331edcfdaafcc40998c97685b3d002) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Die/Dead__008.png using Guid(ce331edcfdaafcc40998c97685b3d002) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '80b1027df71053c7ee01f65511a1c5c1') in 0.0177349 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.422506 seconds.
+  path: Assets/GameResources/Animation/Enemy/Die.anim
+  artifactKey: Guid(3a4727132e81a2c45b73ac988ebf5d9b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Die.anim using Guid(3a4727132e81a2c45b73ac988ebf5d9b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b3b48481e1f290b8002827cb8c6c6957') in 0.0096567 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.820037 seconds.
+  path: Assets/GameResources/Animation/Enemy/Die.anim
+  artifactKey: Guid(3a4727132e81a2c45b73ac988ebf5d9b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Die.anim using Guid(3a4727132e81a2c45b73ac988ebf5d9b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '277fbb326bfb3d6f7b5cc85e9957d1ff') in 0.0105794 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0e6852cd5afef60047086902145b52df') in 0.0193661 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 47.247746 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__002.png
+  artifactKey: Guid(0e60ce3716da3484890f33bb1664cfe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__002.png using Guid(0e60ce3716da3484890f33bb1664cfe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd66379eb1d7bf42ceb2348b9c38e382e') in 0.023414 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.369662 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__002.png
+  artifactKey: Guid(0e60ce3716da3484890f33bb1664cfe8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__002.png using Guid(0e60ce3716da3484890f33bb1664cfe8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0d1318e0d73df75f30c1af7d33aaedda') in 0.0162312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__001.png
+  artifactKey: Guid(45513004c7ae792469e494c2efc42b0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__001.png using Guid(45513004c7ae792469e494c2efc42b0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c5be80991bcc9aa64861a20a6432c2b4') in 0.0131417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__000.png
+  artifactKey: Guid(9513f0061d29dae438ca6941dd79a1ee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__000.png using Guid(9513f0061d29dae438ca6941dd79a1ee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '41b0602bfbdb697de0d84774ad807319') in 0.0202084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.667115 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__000.png
+  artifactKey: Guid(9513f0061d29dae438ca6941dd79a1ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__000.png using Guid(9513f0061d29dae438ca6941dd79a1ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '05ccc67ecf7a7c38f1925e679edd6e9e') in 0.0164583 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.890729 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__000.png
+  artifactKey: Guid(9513f0061d29dae438ca6941dd79a1ee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__000.png using Guid(9513f0061d29dae438ca6941dd79a1ee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '07783f6fd86e712ef6299ebb8383cfa4') in 0.0135952 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.225682 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__001.png
+  artifactKey: Guid(45513004c7ae792469e494c2efc42b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__001.png using Guid(45513004c7ae792469e494c2efc42b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cadf9324693d97ce21cfa0cca14c93bb') in 0.0278213 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.245819 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__001.png
+  artifactKey: Guid(45513004c7ae792469e494c2efc42b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__001.png using Guid(45513004c7ae792469e494c2efc42b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '81a5d4f6444ac8cddc6802bfc91c8276') in 0.0220855 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.884328 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__001.png
+  artifactKey: Guid(45513004c7ae792469e494c2efc42b0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__001.png using Guid(45513004c7ae792469e494c2efc42b0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3436f1f83fb73b6ee129bbf9531b8d7c') in 0.0120514 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.773793 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__002.png
+  artifactKey: Guid(0e60ce3716da3484890f33bb1664cfe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__002.png using Guid(0e60ce3716da3484890f33bb1664cfe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5bd33440eb2098383e9fa85d4f92650a') in 0.0370746 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.865736 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__002.png
+  artifactKey: Guid(0e60ce3716da3484890f33bb1664cfe8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__002.png using Guid(0e60ce3716da3484890f33bb1664cfe8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e9886a70419d1799b988dddd96cb41e6') in 0.013992 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.141038 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__003.png
+  artifactKey: Guid(b364f2205cbdd8b4d9dc9b33d5eaa70a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__003.png using Guid(b364f2205cbdd8b4d9dc9b33d5eaa70a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ed949a976ad2265f2cf7ad3754cf1666') in 0.0163558 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.515921 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__003.png
+  artifactKey: Guid(b364f2205cbdd8b4d9dc9b33d5eaa70a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__003.png using Guid(b364f2205cbdd8b4d9dc9b33d5eaa70a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5dcb67289be372c46f50d9306ae6963c') in 0.0220711 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.886006 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__003.png
+  artifactKey: Guid(b364f2205cbdd8b4d9dc9b33d5eaa70a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__003.png using Guid(b364f2205cbdd8b4d9dc9b33d5eaa70a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '485f6a2a40e8bf570ff6da8531d51fa3') in 0.0120384 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.210840 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__004.png
+  artifactKey: Guid(7d37e7fe50ef7eb46994931fb7ffdfa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__004.png using Guid(7d37e7fe50ef7eb46994931fb7ffdfa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7c2b6406fe5c391a11d6c1daf175e3bd') in 0.0212763 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.371332 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__004.png
+  artifactKey: Guid(7d37e7fe50ef7eb46994931fb7ffdfa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__004.png using Guid(7d37e7fe50ef7eb46994931fb7ffdfa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1c6a78447ec463e8dab86196ee601a25') in 0.0229651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.883670 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__004.png
+  artifactKey: Guid(7d37e7fe50ef7eb46994931fb7ffdfa4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__004.png using Guid(7d37e7fe50ef7eb46994931fb7ffdfa4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'be1053ae4cad472f743c8d315cea7a37') in 0.017436 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.230844 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__005.png
+  artifactKey: Guid(c7c581eb58645e2488cfd0d2fac0c390) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Idle__005.png using Guid(c7c581eb58645e2488cfd0d2fac0c390) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a02dea16be53c0ced4e7b8b79fd49817') in 0.0202497 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.599846 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__005.png
+  artifactKey: Guid(c7c581eb58645e2488cfd0d2fac0c390) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__005.png using Guid(c7c581eb58645e2488cfd0d2fac0c390) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bf0682a4068b28625430e9d86db353a2') in 0.0156478 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.894292 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__005.png
+  artifactKey: Guid(c7c581eb58645e2488cfd0d2fac0c390) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__005.png using Guid(c7c581eb58645e2488cfd0d2fac0c390) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f83ceb9d02d80837d0a8527d1f799ed0') in 0.0135328 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.333263 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__006.png
+  artifactKey: Guid(68d1b49c6e732514fb076e44bbc64681) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__006.png using Guid(68d1b49c6e732514fb076e44bbc64681) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '914158aa5dd52c3672c2607f51c82c98') in 0.0166939 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.887676 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__006.png
+  artifactKey: Guid(68d1b49c6e732514fb076e44bbc64681) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Hurt/Hurt__006.png using Guid(68d1b49c6e732514fb076e44bbc64681) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7568d1698636e4e451c82d0f7cef7cbc') in 0.0147153 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.387171 seconds.
+  path: Assets/GameResources/Animation/Enemy/Hurt.anim
+  artifactKey: Guid(646589cdcff28af4a9b15b1040541440) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Hurt.anim using Guid(646589cdcff28af4a9b15b1040541440) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6b61b85f80877c7d12dd0d3217766baa') in 0.0116167 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.956866 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__000.png
+  artifactKey: Guid(1555ab1243c4fdc45abfbc9de3f848e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__000.png using Guid(1555ab1243c4fdc45abfbc9de3f848e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e92dc6f79f3e9f876f452b7386147b7') in 0.0139332 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.965750 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__009.png
+  artifactKey: Guid(b8d3eb4e4e25d5b42a9c0cbe60ea1aa2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Idle/Idle__009.png using Guid(b8d3eb4e4e25d5b42a9c0cbe60ea1aa2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '35755adefb16e295bc34bd9aac02c6ea') in 0.0140444 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 51.005983 seconds.
+  path: Assets/GameResources/Animation/Enemy/Idle.anim
+  artifactKey: Guid(1a73412cfa782ed4997a1835b2488c03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Idle.anim using Guid(1a73412cfa782ed4997a1835b2488c03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4c2533af94a09e1e32aacaf7a7f0bea4') in 0.0128878 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.985369 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__000.png
+  artifactKey: Guid(096e29cad35bbf74fb6e36a3e49fba72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__000.png using Guid(096e29cad35bbf74fb6e36a3e49fba72) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4b68d48e434b6911e2bc5ad1951393cd') in 0.0439811 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.490414 seconds.
+  path: Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__009.png
+  artifactKey: Guid(a30a32240e336bb4f830c13c3e2757b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/AnimationSprites/Run/Run__009.png using Guid(a30a32240e336bb4f830c13c3e2757b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4e1f7d4cc03b009af5ae7c25717351a8') in 0.016916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.374095 seconds.
+  path: Assets/GameResources/Animation/Enemy/Run.anim
+  artifactKey: Guid(656848c0a7ff09e48904acc54f24ca66) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Run.anim using Guid(656848c0a7ff09e48904acc54f24ca66) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '59d497803365ce4e8985627b9d903a30') in 0.0423321 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 42.276547 seconds.
+  path: Assets/GameResources/Animation/Enemy/Idle.anim
+  artifactKey: Guid(1a73412cfa782ed4997a1835b2488c03) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/Idle.anim using Guid(1a73412cfa782ed4997a1835b2488c03) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f45b15baa8f5ac4ba07c9579888bf100') in 0.0016213 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.840306 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e532dd63fc978f6472bb681154d94de8') in 0.0015471 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 96.086775 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '88f7eea8db26a9741200c07ce2127667') in 0.0019825 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.318523 seconds.
+  path: Assets/GameResources/Animation/Enemy/Idle.anim
+  artifactKey: Guid(1a73412cfa782ed4997a1835b2488c03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Idle.anim using Guid(1a73412cfa782ed4997a1835b2488c03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '15596c3ba0a43714503c251fb3597b5b') in 0.0138201 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/GameResources/Animation/Enemy/Run.anim
+  artifactKey: Guid(656848c0a7ff09e48904acc54f24ca66) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Run.anim using Guid(656848c0a7ff09e48904acc54f24ca66) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e5bea2148c9eb3216072ae8312646c98') in 0.0113897 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GameResources/Animation/Enemy/Hurt.anim
+  artifactKey: Guid(646589cdcff28af4a9b15b1040541440) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Hurt.anim using Guid(646589cdcff28af4a9b15b1040541440) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '44924f2d23422da9bb5f220d50244ec1') in 0.01044 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 37.265163 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '99d325fdf319605243b6b337cfe5a8a4') in 0.0163767 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.234366 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b4eee4e1794dd3e635d1f44446a65dd2') in 0.0099848 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.236832 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ee5d7e105b9299bb727d6289a53d776a') in 0.0024765 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.415294 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a132dbc20a1a93f2b0f2db965a2539c0') in 0.0020466 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.571277 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f3b9e1b6d4063eef65fcf326c41c28cc') in 0.0125858 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 14.146473 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '474760a0f71bfc011760b3e5cd850e76') in 0.0127806 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 24.689067 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b1e5a4918d787b14f8b3c710feb9a1f4') in 0.0112297 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.157035 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bc3ba242138d1216ee11ee7e58042ace') in 0.0026437 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.513963 seconds.
+  path: Assets/GameResources/Animation/Enemy/Enemy.controller
+  artifactKey: Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Enemy.controller using Guid(de0f1e234d2b37148bcde4c96a35fa0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5b7514d29b86aef5a36bf7693a949172') in 0.0111425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 90.687467 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7047bc1b8604748e2f5fd33efc541f0d') in 0.0119362 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.238166 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '52d18fa236ce490f0c32b5a0a312f5aa') in 0.011125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 26.156391 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'af987283c7827741e0ed6c60ee0511ee') in 0.0102954 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.329973 seconds.
+  path: ProjectSettings/TagManager.asset
+  artifactKey: Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '729bfe2bdb0b27246866d4f413db695e') in 0.0011124 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.314327 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7b783c4b9af93e8b23e3302f04bfb40') in 0.0103566 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.48 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6918 unused Assets / (4.4 MB). Loaded Objects now: 7790.
+Memory consumption went from 154.2 MB to 149.8 MB.
+Total: 12.056400 ms (FindLiveObjects: 0.632400 ms CreateObjectMapping: 0.788700 ms MarkObjects: 8.095400 ms  DeleteObjects: 2.538200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 13.745930 seconds.
+  path: Assets/Scripts/Weapons/KunaiProjectile.cs
+  artifactKey: Guid(252070999a998c045bf4f95998f76ea1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Weapons/KunaiProjectile.cs using Guid(252070999a998c045bf4f95998f76ea1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '342d491582d9b8cc78a30d8dbafdfe12') in 0.0167891 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.871 seconds
+Refreshing native plugins compatible for Editor in 2.26 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.949 seconds
+Domain Reload Profiling: 1818ms
+	BeginReloadAssembly (250ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (18ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (52ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (523ms)
+		LoadAssemblies (361ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (270ms)
+			TypeCache.Refresh (13ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (237ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (950ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (748ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (189ms)
+			ProcessInitializeOnLoadAttributes (463ms)
+			ProcessInitializeOnLoadMethodAttributes (70ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (23ms)
+Refreshing native plugins compatible for Editor in 1.44 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6927 unused Assets / (4.6 MB). Loaded Objects now: 7793.
+Memory consumption went from 156.9 MB to 152.3 MB.
+Total: 10.809500 ms (FindLiveObjects: 0.989400 ms CreateObjectMapping: 0.582600 ms MarkObjects: 6.544100 ms  DeleteObjects: 2.691800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.05 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6918 unused Assets / (4.4 MB). Loaded Objects now: 7794.
+Memory consumption went from 157.1 MB to 152.7 MB.
+Total: 8.353700 ms (FindLiveObjects: 0.525900 ms CreateObjectMapping: 0.482100 ms MarkObjects: 5.421300 ms  DeleteObjects: 1.923300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 69.423073 seconds.
+  path: Assets/Scripts/Enemy/EnemyHealth.cs
+  artifactKey: Guid(271702dc349166146a59b89a5ebaa0fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Enemy/EnemyHealth.cs using Guid(271702dc349166146a59b89a5ebaa0fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dfa377bcdabebe368def2b613981bb61') in 0.0129409 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.508533 seconds.
+  path: Assets/Scripts/Enemy/EnemyHealth.cs
+  artifactKey: Guid(271702dc349166146a59b89a5ebaa0fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyHealth.cs using Guid(271702dc349166146a59b89a5ebaa0fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '51124107425ec6173a351c8d9fef5dc0') in 0.0974951 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.777 seconds
+Refreshing native plugins compatible for Editor in 1.13 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.846 seconds
+Domain Reload Profiling: 1623ms
+	BeginReloadAssembly (230ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (14ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (54ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (470ms)
+		LoadAssemblies (367ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (204ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (179ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (846ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (702ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (13ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (134ms)
+			ProcessInitializeOnLoadAttributes (471ms)
+			ProcessInitializeOnLoadMethodAttributes (76ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 2.62 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6928 unused Assets / (4.5 MB). Loaded Objects now: 7797.
+Memory consumption went from 157.0 MB to 152.5 MB.
+Total: 11.830900 ms (FindLiveObjects: 1.067400 ms CreateObjectMapping: 0.996100 ms MarkObjects: 7.099800 ms  DeleteObjects: 2.665900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.39 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6918 unused Assets / (4.2 MB). Loaded Objects now: 7797.
+Memory consumption went from 157.1 MB to 152.9 MB.
+Total: 11.104100 ms (FindLiveObjects: 0.737400 ms CreateObjectMapping: 0.836800 ms MarkObjects: 7.152200 ms  DeleteObjects: 2.376100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 121.570424 seconds.
+  path: Assets/Scripts/Enemy/EnemyHealth.cs
+  artifactKey: Guid(271702dc349166146a59b89a5ebaa0fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyHealth.cs using Guid(271702dc349166146a59b89a5ebaa0fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0b94419f2526ec6a61087959deddd7dd') in 0.0721138 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.06 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.3 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 152.9 MB.
+Total: 7.558300 ms (FindLiveObjects: 0.529000 ms CreateObjectMapping: 0.488900 ms MarkObjects: 4.583600 ms  DeleteObjects: 1.955600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.145344 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9ccbee6c2d4d1ab84233b8d026eafa85') in 0.0063324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.585054 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '49f1b7e19efc3e67755380cf5bde5063') in 0.0112988 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.38 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.3 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 152.9 MB.
+Total: 11.194300 ms (FindLiveObjects: 0.991900 ms CreateObjectMapping: 0.937300 ms MarkObjects: 6.681600 ms  DeleteObjects: 2.582100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 76.103919 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f8d2521ed5e6b3332d7f0ab26b569221') in 0.0154781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.38 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.1 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 153.1 MB.
+Total: 10.273500 ms (FindLiveObjects: 0.541000 ms CreateObjectMapping: 0.572900 ms MarkObjects: 6.785100 ms  DeleteObjects: 2.373200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.010721 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ba2b0f6c8e9f4bb91b6b7c390a9d3c24') in 0.0155341 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.09 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.0 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 153.2 MB.
+Total: 12.077300 ms (FindLiveObjects: 1.139200 ms CreateObjectMapping: 0.920800 ms MarkObjects: 7.515200 ms  DeleteObjects: 2.500300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.667180 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cd5719884d8e5de62489b302f686c723') in 0.0141568 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.52 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.4 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 152.8 MB.
+Total: 11.027900 ms (FindLiveObjects: 0.703000 ms CreateObjectMapping: 0.607900 ms MarkObjects: 6.872700 ms  DeleteObjects: 2.842500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.386164 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '146d53d3852f23a9453ae5cd705cf160') in 0.0067064 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.639722 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c449c3f56b16bc03aa2e5fb7503dca6d') in 0.0119057 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.30 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.5 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 152.7 MB.
+Total: 9.930200 ms (FindLiveObjects: 0.575100 ms CreateObjectMapping: 0.557600 ms MarkObjects: 6.004500 ms  DeleteObjects: 2.790900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 8.237798 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5140e2449e367a8129452761dbd0d3b9') in 0.0050514 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.738902 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f77b891053e8aa3e5705923c097834a4') in 0.0096644 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.54 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.3 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 152.9 MB.
+Total: 11.709300 ms (FindLiveObjects: 1.110900 ms CreateObjectMapping: 0.814100 ms MarkObjects: 7.235800 ms  DeleteObjects: 2.546900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.494013 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5f3247717af6b3d359179eee0e430378') in 0.0202303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.40 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (5.0 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 152.1 MB.
+Total: 11.437600 ms (FindLiveObjects: 1.028800 ms CreateObjectMapping: 0.720700 ms MarkObjects: 6.884800 ms  DeleteObjects: 2.802000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 10.813596 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4c552ef0c438c24b9cdcbb9ba54b0303') in 0.0066273 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.654627 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '25f932de76145954928ea2bc6cb17eb3') in 0.008724 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.09 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (3.7 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 153.5 MB.
+Total: 10.662100 ms (FindLiveObjects: 0.990500 ms CreateObjectMapping: 0.576500 ms MarkObjects: 6.853900 ms  DeleteObjects: 2.240000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 6.076808 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '249cfcb42f93713b18d550c6b0782140') in 0.0148848 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.76 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.9 MB). Loaded Objects now: 7798.
+Memory consumption went from 157.2 MB to 152.3 MB.
+Total: 9.564600 ms (FindLiveObjects: 1.036400 ms CreateObjectMapping: 0.737000 ms MarkObjects: 4.646700 ms  DeleteObjects: 3.142500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 22.233546 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cf9b4ceaf7c0416ffaba3a704ebaec68') in 0.0049274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.641493 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2c29544c68dadaa0cc50eb69e4f3bdab') in 0.1181905 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.812 seconds
+Refreshing native plugins compatible for Editor in 0.95 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.945 seconds
+Domain Reload Profiling: 1757ms
+	BeginReloadAssembly (277ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (18ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (64ms)
+	RebuildCommonClasses (50ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (38ms)
+	LoadAllAssembliesAndSetupDomain (427ms)
+		LoadAssemblies (345ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (209ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (183ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (946ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (768ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (165ms)
+			ProcessInitializeOnLoadAttributes (484ms)
+			ProcessInitializeOnLoadMethodAttributes (90ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Refreshing native plugins compatible for Editor in 2.39 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.6 MB). Loaded Objects now: 7801.
+Memory consumption went from 157.1 MB to 152.5 MB.
+Total: 10.759300 ms (FindLiveObjects: 0.694500 ms CreateObjectMapping: 0.644500 ms MarkObjects: 6.796500 ms  DeleteObjects: 2.621900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 12.517683 seconds.
+  path: Assets/Scripts/Enemy/EnemyAI.cs
+  artifactKey: Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Enemy/EnemyAI.cs using Guid(bccd7a27a673fe346af0cd8f5eb176c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b49c02abdd7eed7e0d3a5b29d13a5cd2') in 0.0054854 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 233.489992 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7cf5993da7d544900e852951991ae35c') in 0.0770482 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.845845 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt
+  artifactKey: Guid(c1280fb1ca71a7346a4d6cd9da868bdc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt using Guid(c1280fb1ca71a7346a4d6cd9da868bdc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ed147824fa4a5022741adadc56d3fbc0') in 0.0005568 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.914790 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt
+  artifactKey: Guid(c1280fb1ca71a7346a4d6cd9da868bdc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt using Guid(c1280fb1ca71a7346a4d6cd9da868bdc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5f4152a6934e26baeadbf902ab10be48') in 0.0110072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.122620 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__000.png
+  artifactKey: Guid(fa6f5406c27db3847bacf7e0a82a099a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__000.png using Guid(fa6f5406c27db3847bacf7e0a82a099a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '393dd329d22d5ebb4bb716845e526aa0') in 0.0669385 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.853641 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__000.png
+  artifactKey: Guid(fa6f5406c27db3847bacf7e0a82a099a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__000.png using Guid(fa6f5406c27db3847bacf7e0a82a099a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f7b38710d0d112d214fd3b864cfe47ca') in 0.0937593 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__004.png
+  artifactKey: Guid(2e69b1b725042344b881897c7a9936e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__004.png using Guid(2e69b1b725042344b881897c7a9936e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c78346ef45a4c559a193a4a474e22e88') in 0.0202744 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__002.png
+  artifactKey: Guid(9941ab252ccbd8e4da1bf7cca890b346) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__002.png using Guid(9941ab252ccbd8e4da1bf7cca890b346) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ce75c8efba4f4a797bc25def30e1188e') in 0.0152397 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__006.png
+  artifactKey: Guid(1c3e14c83bacc2641a9040436cc418f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__006.png using Guid(1c3e14c83bacc2641a9040436cc418f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ed04511852737cadb9cd2c1db87393bd') in 0.0162794 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 31.800524 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Dead__000.png
+  artifactKey: Guid(654faeb190031944795db5776da75c78) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Dead__000.png using Guid(654faeb190031944795db5776da75c78) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3445e44a0e504b55fb6657a0e393dd28') in 0.018521 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.909934 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Dead__000.png
+  artifactKey: Guid(654faeb190031944795db5776da75c78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Dead__000.png using Guid(654faeb190031944795db5776da75c78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0cf55e1e0b43a66316dcc9cfe232f4be') in 0.0132839 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.265949 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__005.png
+  artifactKey: Guid(faf032ae6837d4943ab86778bcd1154f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__005.png using Guid(faf032ae6837d4943ab86778bcd1154f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '243c1cde1dc3aaa0b2942712535ee760') in 0.0217525 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.316629 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__006.png
+  artifactKey: Guid(1c3e14c83bacc2641a9040436cc418f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__006.png using Guid(1c3e14c83bacc2641a9040436cc418f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a7436128e466763c0dad2f18d006532c') in 0.0214179 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.366286 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__000.png
+  artifactKey: Guid(fa6f5406c27db3847bacf7e0a82a099a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__000.png using Guid(fa6f5406c27db3847bacf7e0a82a099a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cde80b1f09be10833087d277c8e93c63') in 0.0188442 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.887125 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__000.png
+  artifactKey: Guid(fa6f5406c27db3847bacf7e0a82a099a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__000.png using Guid(fa6f5406c27db3847bacf7e0a82a099a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a502cba15eb22d087d7df05a06881574') in 0.0466416 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.408535 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__001.png
+  artifactKey: Guid(508f231eaeb1fcd4d833a5a747b0a89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__001.png using Guid(508f231eaeb1fcd4d833a5a747b0a89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2eb653050d573e0114cfdd714eea662e') in 0.0291757 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.968018 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__001.png
+  artifactKey: Guid(508f231eaeb1fcd4d833a5a747b0a89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__001.png using Guid(508f231eaeb1fcd4d833a5a747b0a89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '719ce72abc9c2cfab9ae3db9c0cfa93b') in 0.0141516 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.882969 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__001.png
+  artifactKey: Guid(508f231eaeb1fcd4d833a5a747b0a89c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__001.png using Guid(508f231eaeb1fcd4d833a5a747b0a89c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '903f4ddc2c1f66286b2af81da8c4a750') in 0.0124529 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.673124 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__002.png
+  artifactKey: Guid(9941ab252ccbd8e4da1bf7cca890b346) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__002.png using Guid(9941ab252ccbd8e4da1bf7cca890b346) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3d5e926fa01dfd7dbd340b171eb81baa') in 0.0183734 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.978211 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__002.png
+  artifactKey: Guid(9941ab252ccbd8e4da1bf7cca890b346) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__002.png using Guid(9941ab252ccbd8e4da1bf7cca890b346) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1f6f2fc93d35721de7e25bf95e1cb081') in 0.0151781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.886879 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__002.png
+  artifactKey: Guid(9941ab252ccbd8e4da1bf7cca890b346) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__002.png using Guid(9941ab252ccbd8e4da1bf7cca890b346) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b0cdc278be5ec5c361a374e740c9c10e') in 0.0122919 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.264047 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__003.png
+  artifactKey: Guid(fa208486ed7d2934f853bb796b407d09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__003.png using Guid(fa208486ed7d2934f853bb796b407d09) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7bacbbe46cc06572eb9f260127e3b98a') in 0.0295586 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.896647 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__003.png
+  artifactKey: Guid(fa208486ed7d2934f853bb796b407d09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__003.png using Guid(fa208486ed7d2934f853bb796b407d09) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7ec4e95b5c2c7149c62dec524dfb9916') in 0.0156056 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.886568 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__003.png
+  artifactKey: Guid(fa208486ed7d2934f853bb796b407d09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__003.png using Guid(fa208486ed7d2934f853bb796b407d09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e49780adb05c0eb49e7bcb92c8536b51') in 0.0159887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.244212 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__004.png
+  artifactKey: Guid(2e69b1b725042344b881897c7a9936e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Idle__004.png using Guid(2e69b1b725042344b881897c7a9936e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'de59f1dd79f933f9161419d26b6723cf') in 0.0323588 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.505086 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__004.png
+  artifactKey: Guid(2e69b1b725042344b881897c7a9936e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__004.png using Guid(2e69b1b725042344b881897c7a9936e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f6d44cf1a88bcef15eeb71190c9f83f9') in 0.0156186 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.884242 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__004.png
+  artifactKey: Guid(2e69b1b725042344b881897c7a9936e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__004.png using Guid(2e69b1b725042344b881897c7a9936e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7362bd22485ed88a749ed65125dc201a') in 0.012236 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.421139 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__005.png
+  artifactKey: Guid(faf032ae6837d4943ab86778bcd1154f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__005.png using Guid(faf032ae6837d4943ab86778bcd1154f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4234e5b9054b8805744cddcf60947509') in 0.0140012 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.891935 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__005.png
+  artifactKey: Guid(faf032ae6837d4943ab86778bcd1154f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__005.png using Guid(faf032ae6837d4943ab86778bcd1154f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a5145acaccfe6f588d82b22b27cfeed0') in 0.0135843 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.677772 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__006.png
+  artifactKey: Guid(654faeb190031944795db5776da75c78) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__006.png using Guid(654faeb190031944795db5776da75c78) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '94f08a2328f3874e015227993daf3c6d') in 0.0154515 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.852586 seconds.
+  path: Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__006.png
+  artifactKey: Guid(654faeb190031944795db5776da75c78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/AnimationSprites/Hurt/Hurt__006.png using Guid(654faeb190031944795db5776da75c78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bdede834b48b9660797a96665bd89041') in 0.0145194 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.655143 seconds.
+  path: Assets/GameResources/Animation/Character/Hurt.anim
+  artifactKey: Guid(79c6da3b834f0fc4cab28e3c2d75aa41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/Hurt.anim using Guid(79c6da3b834f0fc4cab28e3c2d75aa41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd95a796f938f99d4d95aa2a0fa8ef57f') in 0.0172351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.516611 seconds.
+  path: Assets/GameResources/Animation/Character/Hurt.anim
+  artifactKey: Guid(79c6da3b834f0fc4cab28e3c2d75aa41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameResources/Animation/Character/Hurt.anim using Guid(79c6da3b834f0fc4cab28e3c2d75aa41) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fe163b9dfce61225c290524ec1a01fd9') in 0.0012629 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 40.727393 seconds.
+  path: Assets/GameResources/Animation/Character/Hurt.anim
+  artifactKey: Guid(79c6da3b834f0fc4cab28e3c2d75aa41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Character/Hurt.anim using Guid(79c6da3b834f0fc4cab28e3c2d75aa41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '037412dc588014af87770f96bb311e0a') in 0.0448657 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.732704 seconds.
+  path: Assets/GameResources/Animation/Enemy/Hurt.anim
+  artifactKey: Guid(646589cdcff28af4a9b15b1040541440) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GameResources/Animation/Enemy/Hurt.anim using Guid(646589cdcff28af4a9b15b1040541440) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'de134a86740f40f39c6d37a51013bfc5') in 0.0130446 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.655 seconds
+Refreshing native plugins compatible for Editor in 0.92 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.748 seconds
+Domain Reload Profiling: 1405ms
+	BeginReloadAssembly (191ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (16ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (393ms)
+		LoadAssemblies (282ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (188ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (167ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (748ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (611ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (126ms)
+			ProcessInitializeOnLoadAttributes (402ms)
+			ProcessInitializeOnLoadMethodAttributes (63ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+Refreshing native plugins compatible for Editor in 1.23 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.3 MB). Loaded Objects now: 7808.
+Memory consumption went from 157.1 MB to 152.8 MB.
+Total: 7.441000 ms (FindLiveObjects: 0.547000 ms CreateObjectMapping: 0.480700 ms MarkObjects: 4.569500 ms  DeleteObjects: 1.842300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.07 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.0 MB). Loaded Objects now: 7808.
+Memory consumption went from 157.3 MB to 153.3 MB.
+Total: 11.416100 ms (FindLiveObjects: 1.010000 ms CreateObjectMapping: 0.578600 ms MarkObjects: 7.448700 ms  DeleteObjects: 2.377400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.754 seconds
+Refreshing native plugins compatible for Editor in 0.83 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.850 seconds
+Domain Reload Profiling: 1606ms
+	BeginReloadAssembly (233ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (14ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (27ms)
+	LoadAllAssembliesAndSetupDomain (446ms)
+		LoadAssemblies (325ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (235ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (202ms)
+			ResolveRequiredComponents (16ms)
+	FinalizeReload (850ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (685ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (156ms)
+			ProcessInitializeOnLoadAttributes (434ms)
+			ProcessInitializeOnLoadMethodAttributes (71ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Refreshing native plugins compatible for Editor in 1.03 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.2 MB). Loaded Objects now: 7811.
+Memory consumption went from 157.1 MB to 152.8 MB.
+Total: 11.013500 ms (FindLiveObjects: 1.018700 ms CreateObjectMapping: 0.600200 ms MarkObjects: 6.683800 ms  DeleteObjects: 2.709000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.08 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.5 MB). Loaded Objects now: 7811.
+Memory consumption went from 157.2 MB to 152.7 MB.
+Total: 12.989200 ms (FindLiveObjects: 0.674200 ms CreateObjectMapping: 0.845500 ms MarkObjects: 8.629100 ms  DeleteObjects: 2.838700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.827 seconds
+Refreshing native plugins compatible for Editor in 0.90 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.865 seconds
+Domain Reload Profiling: 1691ms
+	BeginReloadAssembly (236ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (14ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (47ms)
+	RebuildCommonClasses (49ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (495ms)
+		LoadAssemblies (377ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (231ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (208ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (865ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (715ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (158ms)
+			ProcessInitializeOnLoadAttributes (456ms)
+			ProcessInitializeOnLoadMethodAttributes (78ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 0.99 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (5.0 MB). Loaded Objects now: 7814.
+Memory consumption went from 157.2 MB to 152.2 MB.
+Total: 10.230300 ms (FindLiveObjects: 0.526100 ms CreateObjectMapping: 0.476300 ms MarkObjects: 6.677700 ms  DeleteObjects: 2.544100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.04 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.0 MB). Loaded Objects now: 7814.
+Memory consumption went from 157.4 MB to 153.3 MB.
+Total: 9.798500 ms (FindLiveObjects: 1.048800 ms CreateObjectMapping: 0.744700 ms MarkObjects: 5.437200 ms  DeleteObjects: 2.566100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.746 seconds
+Refreshing native plugins compatible for Editor in 0.87 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.892 seconds
+Domain Reload Profiling: 1637ms
+	BeginReloadAssembly (228ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (15ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (50ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (433ms)
+		LoadAssemblies (321ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (211ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (182ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (892ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (743ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (191ms)
+			ProcessInitializeOnLoadAttributes (450ms)
+			ProcessInitializeOnLoadMethodAttributes (75ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+Refreshing native plugins compatible for Editor in 0.93 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.2 MB). Loaded Objects now: 7817.
+Memory consumption went from 157.2 MB to 153.0 MB.
+Total: 10.218600 ms (FindLiveObjects: 1.007500 ms CreateObjectMapping: 0.536400 ms MarkObjects: 6.236400 ms  DeleteObjects: 2.436700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.50 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.4 MB). Loaded Objects now: 7817.
+Memory consumption went from 157.4 MB to 153.0 MB.
+Total: 11.053800 ms (FindLiveObjects: 1.197700 ms CreateObjectMapping: 0.741200 ms MarkObjects: 6.635300 ms  DeleteObjects: 2.478400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.802 seconds
+Refreshing native plugins compatible for Editor in 0.87 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.806 seconds
+Domain Reload Profiling: 1609ms
+	BeginReloadAssembly (234ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (20ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (45ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (26ms)
+	LoadAllAssembliesAndSetupDomain (485ms)
+		LoadAssemblies (360ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (231ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (201ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (807ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (662ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (144ms)
+			ProcessInitializeOnLoadAttributes (424ms)
+			ProcessInitializeOnLoadMethodAttributes (71ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 1.01 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.0 MB). Loaded Objects now: 7820.
+Memory consumption went from 157.3 MB to 153.3 MB.
+Total: 11.348300 ms (FindLiveObjects: 1.046900 ms CreateObjectMapping: 0.734700 ms MarkObjects: 7.341600 ms  DeleteObjects: 2.223500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 551.207505 seconds.
+  path: ProjectSettings/TagManager.asset
+  artifactKey: Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'abaee929d6618e6bd843a821ec3f20e3') in 0.0723086 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.93 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6920 unused Assets / (4.2 MB). Loaded Objects now: 7820.
+Memory consumption went from 157.5 MB to 153.3 MB.
+Total: 12.363300 ms (FindLiveObjects: 1.032600 ms CreateObjectMapping: 0.690100 ms MarkObjects: 8.018000 ms  DeleteObjects: 2.620800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.02 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.4 MB). Loaded Objects now: 7820.
+Memory consumption went from 157.5 MB to 153.1 MB.
+Total: 8.313000 ms (FindLiveObjects: 0.576600 ms CreateObjectMapping: 0.528300 ms MarkObjects: 5.096800 ms  DeleteObjects: 2.110300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.656 seconds
+Refreshing native plugins compatible for Editor in 0.85 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.758 seconds
+Domain Reload Profiling: 1415ms
+	BeginReloadAssembly (191ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (13ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (43ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (27ms)
+	LoadAllAssembliesAndSetupDomain (391ms)
+		LoadAssemblies (291ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (184ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (160ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (758ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (626ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (132ms)
+			ProcessInitializeOnLoadAttributes (410ms)
+			ProcessInitializeOnLoadMethodAttributes (64ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 1.06 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.4 MB). Loaded Objects now: 7823.
+Memory consumption went from 157.3 MB to 153.0 MB.
+Total: 8.104200 ms (FindLiveObjects: 0.562000 ms CreateObjectMapping: 0.521400 ms MarkObjects: 4.918400 ms  DeleteObjects: 2.101000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.655 seconds
+Refreshing native plugins compatible for Editor in 0.86 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.793 seconds
+Domain Reload Profiling: 1449ms
+	BeginReloadAssembly (188ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (16ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (39ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (23ms)
+	LoadAllAssembliesAndSetupDomain (400ms)
+		LoadAssemblies (301ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (182ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (161ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (793ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (655ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (128ms)
+			ProcessInitializeOnLoadAttributes (436ms)
+			ProcessInitializeOnLoadMethodAttributes (70ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 1.28 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.3 MB). Loaded Objects now: 7826.
+Memory consumption went from 157.4 MB to 153.1 MB.
+Total: 7.533900 ms (FindLiveObjects: 0.565000 ms CreateObjectMapping: 0.500300 ms MarkObjects: 4.537800 ms  DeleteObjects: 1.929800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.99 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.4 MB). Loaded Objects now: 7826.
+Memory consumption went from 157.5 MB to 153.2 MB.
+Total: 12.048700 ms (FindLiveObjects: 0.752000 ms CreateObjectMapping: 1.013500 ms MarkObjects: 7.409600 ms  DeleteObjects: 2.872000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.769 seconds
+Refreshing native plugins compatible for Editor in 1.69 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.865 seconds
+Domain Reload Profiling: 1631ms
+	BeginReloadAssembly (225ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (20ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (41ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (443ms)
+		LoadAssemblies (329ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (217ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (194ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (866ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (685ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (153ms)
+			ProcessInitializeOnLoadAttributes (443ms)
+			ProcessInitializeOnLoadMethodAttributes (70ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 1.25 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (3.6 MB). Loaded Objects now: 7829.
+Memory consumption went from 157.4 MB to 153.8 MB.
+Total: 9.808900 ms (FindLiveObjects: 0.976100 ms CreateObjectMapping: 0.594700 ms MarkObjects: 6.493900 ms  DeleteObjects: 1.742600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.644 seconds
+Refreshing native plugins compatible for Editor in 0.96 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.760 seconds
+Domain Reload Profiling: 1405ms
+	BeginReloadAssembly (182ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (13ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (36ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (391ms)
+		LoadAssemblies (291ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (182ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (161ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (761ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (620ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (133ms)
+			ProcessInitializeOnLoadAttributes (407ms)
+			ProcessInitializeOnLoadMethodAttributes (61ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 1.75 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.6 MB). Loaded Objects now: 7832.
+Memory consumption went from 161.3 MB to 156.7 MB.
+Total: 7.991300 ms (FindLiveObjects: 0.574700 ms CreateObjectMapping: 0.521200 ms MarkObjects: 4.827400 ms  DeleteObjects: 2.066700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.647 seconds
+Refreshing native plugins compatible for Editor in 0.86 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.789 seconds
+Domain Reload Profiling: 1437ms
+	BeginReloadAssembly (176ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (12ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (34ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (34ms)
+	LoadAllAssembliesAndSetupDomain (394ms)
+		LoadAssemblies (288ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (187ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (166ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (789ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (650ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (130ms)
+			ProcessInitializeOnLoadAttributes (426ms)
+			ProcessInitializeOnLoadMethodAttributes (74ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+Refreshing native plugins compatible for Editor in 1.20 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.4 MB). Loaded Objects now: 7835.
+Memory consumption went from 161.4 MB to 157.0 MB.
+Total: 8.031900 ms (FindLiveObjects: 0.545500 ms CreateObjectMapping: 0.522000 ms MarkObjects: 4.814900 ms  DeleteObjects: 2.148100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.42 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.5 MB). Loaded Objects now: 7835.
+Memory consumption went from 161.5 MB to 157.1 MB.
+Total: 12.235300 ms (FindLiveObjects: 1.086800 ms CreateObjectMapping: 0.769800 ms MarkObjects: 7.741900 ms  DeleteObjects: 2.635200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.683 seconds
+Refreshing native plugins compatible for Editor in 0.90 ms, found 4 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.827 seconds
+Domain Reload Profiling: 1510ms
+	BeginReloadAssembly (213ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (16ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (40ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (26ms)
+	LoadAllAssembliesAndSetupDomain (391ms)
+		LoadAssemblies (306ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (181ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (159ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (827ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (677ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (140ms)
+			ProcessInitializeOnLoadAttributes (433ms)
+			ProcessInitializeOnLoadMethodAttributes (82ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 0.97 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (4.3 MB). Loaded Objects now: 7838.
+Memory consumption went from 161.4 MB to 157.1 MB.
+Total: 7.529300 ms (FindLiveObjects: 0.535000 ms CreateObjectMapping: 0.461000 ms MarkObjects: 4.697100 ms  DeleteObjects: 1.835100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
